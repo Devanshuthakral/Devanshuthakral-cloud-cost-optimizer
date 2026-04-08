@@ -1,0 +1,25 @@
+{
+  "agents": {
+    "test/a1": {
+      "agent_id": "test/a1",
+      "agent_name": "A1",
+      "company": "Test",
+      "algorithm": "dqn",
+      "status": "training",
+      "created_at": "2026-04-08T20:16:06.396151"
+    }
+  },
+  "companies": {
+    "test": {
+      "name": "Test",
+      "slug": "test",
+      "description": "",
+      "contact_email": "",
+      "industry": "",
+      "registered_at": "2026-04-08T20:16:05.946822",
+      "agents": [
+        "test/a1"
+      ]
+    }
+  }
+}
